@@ -294,7 +294,7 @@ _Implementations of server and client applications and other examples._
 
 ## Gateways (OPC Classic)
 
-coming soon
+- [OpcDaGatewayWorker](https://github.com/ertugrulkaya/OpcDaGatewayWorker) - OPC DA to OPC UA gateway for .NET. Requires the commercial Traeger SDK. [MIT]
 
 ## Community
 
